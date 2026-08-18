@@ -1,0 +1,150 @@
+{
+  "info": {
+    "_postman_id": "d181bc04-30e9-4e66-bc11-c8b1d5b9a5ce",
+    "name": "ToDoRestAPI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "57322447",
+    "_collection_link": "https://go.postman.co/collection/57322447-d181bc04-30e9-4e66-bc11-c8b1d5b9a5ce?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "PostTask",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Complete REST API Assignment\",\r\n  \"description\": \"REST API has been completed and tested\",\r\n  \"dueDate\": \"2026-12-20\",\r\n  \"isCompleted\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetAllTask",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Complete REST API Assignment\",\r\n  \"description\": \"Build the collaborative To-Do List application\",\r\n  \"dueDate\": \"2026-12-12\",\r\n  \"isCompleted\": false\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetTaskById",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Complete REST API Assignment\",\r\n  \"description\": \"Build the collaborative To-Do List application\",\r\n  \"dueDate\": \"2026-12-12\",\r\n  \"isCompleted\": false\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks/6a83b1cfe8c217c665bddb4a",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks",
+            "6a83b1cfe8c217c665bddb4a"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UpdateTask",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"MongoDB Updated\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks/6a83b1ade8c217c665bddb49",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks",
+            "6a83b1ade8c217c665bddb49"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeleteTask",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"MongoDB Updated\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks/6a83b1cfe8c217c665bddb4a",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks",
+            "6a83b1cfe8c217c665bddb4a"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
